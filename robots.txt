@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sigmabodyparts.onrender.com/sitemap.xml
+Sitemap: https://sigmabodypartsusa.github.io/rear-collision-repair-guide/sitemap.xml
